@@ -6,8 +6,7 @@ Designed with clean UI/UX principles, smooth Framer Motion animations, and a min
 ---
 
 ## 🎨 Live Demo  
-👉 **https://your-portfolio-link.com**  
-(Replace with your deployed link)
+👉 **https://harshmendhe-portfolio.vercel.app/**  
 
 ---
 
@@ -100,7 +99,7 @@ If you'd like to collaborate or discuss opportunities:
 
 **📍 Location:** Indore, Madhya Pradesh  
 **📩 Email:** harshmendhe349@gmail.com  
-**🔗 Portfolio:** https://your-portfolio-link.com  
+**🔗 Portfolio:** https://harshmendhe-portfolio.vercel.app/  
 **🐙 GitHub:** https://github.com/Harshmendhe349/
 **💼 LinkedIn:** https://www.linkedin.com/in/harsh-mendhe-6634181a8/  
 
